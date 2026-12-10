@@ -20,6 +20,14 @@
     "rules": {
       "preset": "recommended",
       "style": {
+        "noRestrictedImports": {
+          "level": "error",
+          "options": {
+            "paths": {
+              "@mui/icons-material": "Import icons individually to avoid loading the entire icon library."
+            }
+          }
+        },
         "useImportType": "error"
       }
     }

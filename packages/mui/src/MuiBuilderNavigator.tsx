@@ -1,6 +1,6 @@
 import type { FormSchema } from "@form-engine-ts/core";
 import { FormEngineI18nContext, FormEngineI18nProviderScopeContext } from "@form-engine-ts/react";
-import { ChevronRight } from "@mui/icons-material";
+import ChevronRight from "@mui/icons-material/ChevronRight";
 import { Collapse, IconButton, List, ListItem, ListItemButton, ListItemText, Paper, Typography } from "@mui/material";
 import { useContext, useEffect, useState } from "react";
 

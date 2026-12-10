@@ -1,3 +1,8 @@
+## v8.2.6 — 2026-12-10
+
+- Reduced MUI package import overhead by importing icons individually.
+- Updated XML dependencies and aligned all 21 published packages to version 8.2.6.
+
 ## v8.2.5 — 2026-11-02
 
 - Added preview and storage integration coverage for idempotent retries, response limits, and runtime settings failures.
