@@ -48,10 +48,10 @@
     "@form-engine-ts/core": "workspace:*"
   },
   "peerDependencies": {
-    "mongodb": "^6.0.0"
+    "mongodb": "^7.9.0"
   },
   "devDependencies": {
-    "mongodb": "^6.0.0",
+    "mongodb": "^7.9.0",
     "@form-engine-ts/storage": "workspace:*"
   }
 }
