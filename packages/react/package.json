@@ -97,7 +97,7 @@
     "typescript"
   ],
   "scripts": {
-    "build": "tsup src/index.ts --format esm,cjs --dts --clean --external react --external react/jsx-runtime --external @form-engine-ts/core --external @form-engine-ts/privacy && tsup src/attempt.ts src/builder.tsx src/contentRenderer.tsx src/context.tsx src/hooks.ts src/i18n.ts src/receipt.ts src/renderer.tsx src/submission.ts src/submissionIdentity.ts src/types.ts --format esm,cjs --dts --external react --external react/jsx-runtime --external @form-engine-ts/core --external @form-engine-ts/privacy && tsup src/styles.css --format esm,cjs --external react --external react/jsx-runtime --external @form-engine-ts/core --external @form-engine-ts/privacy",
+    "build": "tsup --config tsup.react.config.ts && tsup src/index.ts --format esm,cjs --dts-only --external react --external react/jsx-runtime --external @form-engine-ts/core --external @form-engine-ts/privacy && tsup src/attempt.ts src/builder.tsx src/contentRenderer.tsx src/context.tsx src/hooks.ts src/i18n.ts src/receipt.ts src/renderer.tsx src/submission.ts src/submissionIdentity.ts src/types.ts --format esm,cjs --dts-only --external react --external react/jsx-runtime --external @form-engine-ts/core --external @form-engine-ts/privacy && tsup src/styles.css --format esm,cjs --external react --external react/jsx-runtime --external @form-engine-ts/core --external @form-engine-ts/privacy",
     "check": "biome check . && tsc --noEmit",
     "test": "vitest run --globals",
     "typecheck": "tsc --noEmit"
