@@ -1,3 +1,9 @@
+## v8.2.7 — 2026-12-16
+
+- Fixed React provider and renderer interoperability across package entry points in ESM and CommonJS.
+- Added package export regression checks for shared React context behavior.
+- Updated development dependencies and aligned all 21 published packages to version 8.2.7.
+
 ## v8.2.6 — 2026-12-10
 
 - Reduced MUI package import overhead by importing icons individually.
