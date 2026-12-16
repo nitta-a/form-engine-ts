@@ -1,6 +1,7 @@
 import { access, readFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { checkReactPackageContext } from "../packages/react/test/package-context.mjs";
 
 const root = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const packageDirectories = ["packages/core", "packages/react", "packages/mui"];
@@ -22,3 +23,6 @@ for (const packageDirectory of packageDirectories) {
 }
 
 console.log(`Verified package export targets for ${packageDirectories.length} packages.`);
+
+await checkReactPackageContext();
+console.log("Verified React provider/renderer interoperability for ESM and CommonJS package exports.");

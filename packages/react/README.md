@@ -71,7 +71,10 @@ import { useFormBuilder } from "@form-engine-ts/react/hooks";
 ```
 
 The `@form-engine-ts/react/content-renderer`, `/context`, `/i18n`, `/submission`, `/attempt`, and `/receipt` subpaths
-are also available. Import `@form-engine-ts/react/styles.css` explicitly when using the package styles.
+are also available. Root and focused imports can be mixed within ESM or within CommonJS. For example,
+a `FormProvider` from the root can supply the schema to a `FormRenderer` from `/renderer`.
+
+Import `@form-engine-ts/react/styles.css` explicitly when using the package styles.
 
 ## Choice field layout
 
