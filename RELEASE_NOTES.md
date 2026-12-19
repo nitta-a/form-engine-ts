@@ -1,3 +1,8 @@
+## v8.2.8 — 2026-12-19
+
+- Updated Vite from 8.3.5 to 8.3.8 to address [GHSA-p4f5-76q4-ffq7](https://github.com/advisories/GHSA-p4f5-76q4-ffq7), a remote code execution vulnerability in network-exposed development servers.
+- Aligned all 21 published packages to version 8.2.8. Public APIs and runtime code are unchanged.
+
 ## v8.2.7 — 2026-12-16
 
 - Fixed React provider and renderer interoperability across package entry points in ESM and CommonJS.
