@@ -1,3 +1,8 @@
+## v8.2.9 — 2026-12-26
+
+- Updated the workspace `parse5` resolution to patched version 8.1.1 to address [GHSA-wp8c-jm64-5g84](https://github.com/advisories/GHSA-wp8c-jm64-5g84), a high-severity denial-of-service vulnerability.
+- Aligned all 21 published packages to version 8.2.9. Public APIs and runtime code are unchanged.
+
 ## v8.2.8 — 2026-12-19
 
 - Updated Vite from 8.3.5 to 8.3.8 to address [GHSA-p4f5-76q4-ffq7](https://github.com/advisories/GHSA-p4f5-76q4-ffq7), a remote code execution vulnerability in network-exposed development servers.

@@ -1,6 +1,6 @@
 {
   "name": "@form-engine-ts/translator-google-v3",
-  "version": "8.2.8",
+  "version": "8.2.9",
   "publishConfig": {
     "access": "public"
   },
